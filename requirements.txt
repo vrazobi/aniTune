@@ -1,0 +1,7 @@
+rdflib
+streamlit
+pandas
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb

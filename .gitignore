@@ -1,0 +1,14 @@
+# Lingkungan Python
+.venv/
+__pycache__/
+*.pyc
+
+# Indeks Chroma: dibangun ulang otomatis saat aplikasi pertama kali dibuka
+chroma_db/
+
+# Dataset mentah (36 MB). Aplikasi cukup memakai assets/anime_assets.json;
+# folder ini hanya dibutuhkan untuk menjalankan normalizer.py / build_assets.py.
+datasetanime/
+
+# Cadangan
+*.bak

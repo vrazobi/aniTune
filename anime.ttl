@@ -802,3 +802,20 @@
     :producedByStudio :studioWit ;
     :licensedBy :agentCrunchyroll ;
     :hasGenre :genreComedy, :genreAction .
+# --- Label yang sebelumnya hilang (instans dari anime.ttl tanpa rdfs:label) ---
+:studioMappa rdfs:label "MAPPA" .
+:studioCloverWorks rdfs:label "CloverWorks" .
+:studioWit rdfs:label "Wit Studio" .
+:studioToei rdfs:label "Toei Animation" .
+:studioKyoAni rdfs:label "Kyoto Animation" .
+:genreMecha rdfs:label "Mecha" .
+:genreMusic rdfs:label "Music" .
+:genreSciFi rdfs:label "Sci-Fi" .
+:seasonSpring2023 rdfs:label "Spring 2023" .
+:seasonSummer1988 rdfs:label "Summer 1988" .
+:seasonFall2013 rdfs:label "Fall 2013" .
+:seasonFall2020 rdfs:label "Fall 2020" .
+:seasonSpring2009 rdfs:label "Spring 2009" .
+:seasonWinter2019 rdfs:label "Winter 2019" .
+:seasonFall2022 rdfs:label "Fall 2022" .
+:seasonSummer2016 rdfs:label "Summer 2016" .
